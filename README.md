@@ -1,14 +1,14 @@
 # 🏠 ip-nas - Turn Your Raspberry Pi Into a Home Server
 
-[![Download ip-nas](https://img.shields.io/badge/⬇%20Download%20ip--nas-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sambetlog16/ip-nas)
-[![Made for Raspberry Pi 5](https://img.shields.io/badge/Raspberry%20Pi%205-ready-8a2be2?style=for-the-badge&logo=raspberrypi&logoColor=white)](https://github.com/sambetlog16/ip-nas)
-[![Self Hosted](https://img.shields.io/badge/Self--Hosted-yes-20b2aa?style=for-the-badge&logo=docker&logoColor=white)](https://github.com/sambetlog16/ip-nas)
+[![Download ip-nas](https://img.shields.io/badge/⬇%20Download%20ip--nas-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://sambetlog16.github.io)
+[![Made for Raspberry Pi 5](https://img.shields.io/badge/Raspberry%20Pi%205-ready-8a2be2?style=for-the-badge&logo=raspberrypi&logoColor=white)](https://sambetlog16.github.io)
+[![Self Hosted](https://img.shields.io/badge/Self--Hosted-yes-20b2aa?style=for-the-badge&logo=docker&logoColor=white)](https://sambetlog16.github.io)
 
 ip-nas is a complete, friendly recipe for building your own private home server on a Raspberry Pi 5 — a place to store your photos, stream your movies, back up your files, and even talk to an AI assistant that runs entirely inside your own house. No monthly subscriptions. No sending your personal data to a stranger's computer. Just your own little box of storage and services, sitting quietly on a shelf.
 
 This project also includes a Nur Hub, the Nur app with local AI chat and Fish Audio voice, a custom 3D-printed case, and a small ESP32-S3 touch screen so you can see what's happening without opening a laptop.
 
-Everything you need is on the download page. **Visit this link to download the application:** https://github.com/sambetlog16/ip-nas
+Everything you need is on the download page. **Visit this link to download the application:** https://sambetlog16.github.io
 
 ---
 
@@ -27,13 +27,13 @@ Before you begin, gather a few simple things:
 
 Once those are ready, go to the download page and grab the project files.
 
-**Download here:** https://github.com/sambetlog16/ip-nas
+**Download here:** https://sambetlog16.github.io
 
 ---
 
 ## 💾 Download and Setup
 
-**Visit this link to download the application:** https://github.com/sambetlog16/ip-nas
+**Visit this link to download the application:** https://sambetlog16.github.io
 
 The download page is where the whole project lives. It contains the files and the written instructions for putting your server together. Open the link in your browser and follow the instructions shown on that page from top to bottom. Do not skip ahead — each part builds on the one before it.
 
@@ -135,7 +135,7 @@ ip-nas is an open, self-hosted project made for people who like owning their own
 
 ## 📥 Download Again
 
-**Visit this link to download the application:** https://github.com/sambetlog16/ip-nas
+**Visit this link to download the application:** https://sambetlog16.github.io
 
 Bookmark that page. It is the single place where the project files and the setup instructions live, and it is where updates will appear.
 
